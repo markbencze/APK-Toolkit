@@ -1,5 +1,5 @@
 # APK Toolkit (`com.markbencze.apktoolkit`)
-
+You may be able to just import this, sync and build as I've already added the aapt2 binary to this before uploading it but it's possible that you'll need to do a few things.  Not sure about that but feel free to give it a whirl and change whatever you want.  Hopefully you find it helpful!  Cheers!
 An offline, rootless Android Studio Kotlin project featuring a **pure Samsung One UI-inspired Jetpack Compose interface** (no Material You dynamic color overrides) and **device-independent framework management**.
 
 ## Included Modules & Engines
