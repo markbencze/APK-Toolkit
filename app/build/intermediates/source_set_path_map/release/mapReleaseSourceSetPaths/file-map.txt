@@ -1,0 +1,48 @@
+com.markbencze.apktoolkit.app-lifecycle-runtime-compose-release-0 C:\Users\harve\.gradle\caches\9.6.0\transforms\03530df8a86f395d651995f0ad6708f4\transformed\lifecycle-runtime-compose-release\res
+com.markbencze.apktoolkit.app-ui-release-1 C:\Users\harve\.gradle\caches\9.6.0\transforms\0929f89c804615d835434d0e2f180a9f\transformed\ui-release\res
+com.markbencze.apktoolkit.app-ui-unit-release-2 C:\Users\harve\.gradle\caches\9.6.0\transforms\094f79983fbcf41c774cdea628e993c3\transformed\ui-unit-release\res
+com.markbencze.apktoolkit.app-material-icons-core-release-3 C:\Users\harve\.gradle\caches\9.6.0\transforms\0eee8533f0b853ad00881fb84363670d\transformed\material-icons-core-release\res
+com.markbencze.apktoolkit.app-annotation-experimental-1.4.1-4 C:\Users\harve\.gradle\caches\9.6.0\transforms\368ada3d30f975e1d2e4998cdb96436d\transformed\annotation-experimental-1.4.1\res
+com.markbencze.apktoolkit.app-animation-core-release-5 C:\Users\harve\.gradle\caches\9.6.0\transforms\3b6e6fe0b9815a261162395bcb6e9f28\transformed\animation-core-release\res
+com.markbencze.apktoolkit.app-savedstate-release-6 C:\Users\harve\.gradle\caches\9.6.0\transforms\43fdf9cda7117ddb90a8b25d05d75747\transformed\savedstate-release\res
+com.markbencze.apktoolkit.app-savedstate-ktx-1.3.0-7 C:\Users\harve\.gradle\caches\9.6.0\transforms\4577ca632f38fcfa16fed20d93119d91\transformed\savedstate-ktx-1.3.0\res
+com.markbencze.apktoolkit.app-core-1.16.0-8 C:\Users\harve\.gradle\caches\9.6.0\transforms\4e2b3d4730dfeed462a30f685de1cfcd\transformed\core-1.16.0\res
+com.markbencze.apktoolkit.app-ui-graphics-release-9 C:\Users\harve\.gradle\caches\9.6.0\transforms\4e45728da406f8c7b535e61e6fe48532\transformed\ui-graphics-release\res
+com.markbencze.apktoolkit.app-lifecycle-viewmodel-ktx-2.9.0-10 C:\Users\harve\.gradle\caches\9.6.0\transforms\5002aa10ffe182ab1b1b6b6b9245b35d\transformed\lifecycle-viewmodel-ktx-2.9.0\res
+com.markbencze.apktoolkit.app-lifecycle-viewmodel-savedstate-release-11 C:\Users\harve\.gradle\caches\9.6.0\transforms\57ec6e7d3c85d5f3fa454787c3d6d461\transformed\lifecycle-viewmodel-savedstate-release\res
+com.markbencze.apktoolkit.app-lifecycle-livedata-core-2.9.0-12 C:\Users\harve\.gradle\caches\9.6.0\transforms\5c44ecd44b05fe5f1bc6aad6280971e4\transformed\lifecycle-livedata-core-2.9.0\res
+com.markbencze.apktoolkit.app-runtime-saveable-release-13 C:\Users\harve\.gradle\caches\9.6.0\transforms\5d8f90f0e267d3f90f929c47dd71185b\transformed\runtime-saveable-release\res
+com.markbencze.apktoolkit.app-material3-release-14 C:\Users\harve\.gradle\caches\9.6.0\transforms\60c4edb7ca22cfd3d220cab16aba84e8\transformed\material3-release\res
+com.markbencze.apktoolkit.app-activity-compose-1.10.1-15 C:\Users\harve\.gradle\caches\9.6.0\transforms\6393764949fc5539b1be58047962cdd9\transformed\activity-compose-1.10.1\res
+com.markbencze.apktoolkit.app-navigation-common-release-16 C:\Users\harve\.gradle\caches\9.6.0\transforms\6d1f2d6d32eb85923748b1bd4d8efac9\transformed\navigation-common-release\res
+com.markbencze.apktoolkit.app-lifecycle-viewmodel-release-17 C:\Users\harve\.gradle\caches\9.6.0\transforms\77d48af4404b301b6db645f70a38e3ae\transformed\lifecycle-viewmodel-release\res
+com.markbencze.apktoolkit.app-core-runtime-2.2.0-18 C:\Users\harve\.gradle\caches\9.6.0\transforms\78eaee920e61daec668548d70bd80193\transformed\core-runtime-2.2.0\res
+com.markbencze.apktoolkit.app-activity-ktx-1.10.1-19 C:\Users\harve\.gradle\caches\9.6.0\transforms\7f268575fbc3d4131bc78bebe4683435\transformed\activity-ktx-1.10.1\res
+com.markbencze.apktoolkit.app-profileinstaller-1.4.0-20 C:\Users\harve\.gradle\caches\9.6.0\transforms\826b4243007d1a6f982a8f73dac3ed3d\transformed\profileinstaller-1.4.0\res
+com.markbencze.apktoolkit.app-core-ktx-1.16.0-21 C:\Users\harve\.gradle\caches\9.6.0\transforms\840c5642d0a5b1d45935be7b0027a620\transformed\core-ktx-1.16.0\res
+com.markbencze.apktoolkit.app-material-icons-extended-release-22 C:\Users\harve\.gradle\caches\9.6.0\transforms\91518da48ee90c005e69dd156d88f93c\transformed\material-icons-extended-release\res
+com.markbencze.apktoolkit.app-startup-runtime-1.1.1-23 C:\Users\harve\.gradle\caches\9.6.0\transforms\91b143a6ef7173fb53277a7c39fe286b\transformed\startup-runtime-1.1.1\res
+com.markbencze.apktoolkit.app-ui-text-release-24 C:\Users\harve\.gradle\caches\9.6.0\transforms\9628990ce25807911f6c5e9b1f37fbd8\transformed\ui-text-release\res
+com.markbencze.apktoolkit.app-lifecycle-process-2.9.0-25 C:\Users\harve\.gradle\caches\9.6.0\transforms\965dc06479bab50c2673baab4d41a4b5\transformed\lifecycle-process-2.9.0\res
+com.markbencze.apktoolkit.app-foundation-layout-release-26 C:\Users\harve\.gradle\caches\9.6.0\transforms\9ce435af2f70016b4cd1c0b4d1c2afdd\transformed\foundation-layout-release\res
+com.markbencze.apktoolkit.app-core-viewtree-1.0.0-27 C:\Users\harve\.gradle\caches\9.6.0\transforms\a0a2366769632e392cba6d7714ff2d35\transformed\core-viewtree-1.0.0\res
+com.markbencze.apktoolkit.app-lifecycle-viewmodel-compose-release-28 C:\Users\harve\.gradle\caches\9.6.0\transforms\a4d5947b60df4fd366cdcbd9bb2ad511\transformed\lifecycle-viewmodel-compose-release\res
+com.markbencze.apktoolkit.app-foundation-release-29 C:\Users\harve\.gradle\caches\9.6.0\transforms\b9aa92d1b3ca528a97180dd03e939e6b\transformed\foundation-release\res
+com.markbencze.apktoolkit.app-activity-1.10.1-30 C:\Users\harve\.gradle\caches\9.6.0\transforms\c7a1def959d60de35b817d6ded59e84e\transformed\activity-1.10.1\res
+com.markbencze.apktoolkit.app-emoji2-1.4.0-31 C:\Users\harve\.gradle\caches\9.6.0\transforms\cb90db5cb5adceb0c18c2858c8b60f08\transformed\emoji2-1.4.0\res
+com.markbencze.apktoolkit.app-customview-poolingcontainer-1.0.0-32 C:\Users\harve\.gradle\caches\9.6.0\transforms\d29bcf106c62853d620cdc8d9315de56\transformed\customview-poolingcontainer-1.0.0\res
+com.markbencze.apktoolkit.app-savedstate-compose-release-33 C:\Users\harve\.gradle\caches\9.6.0\transforms\d3dccf388a70734635651993674e761f\transformed\savedstate-compose-release\res
+com.markbencze.apktoolkit.app-lifecycle-runtime-release-34 C:\Users\harve\.gradle\caches\9.6.0\transforms\e1a05a021bdd75ac97a6dca4124869d6\transformed\lifecycle-runtime-release\res
+com.markbencze.apktoolkit.app-navigation-compose-release-35 C:\Users\harve\.gradle\caches\9.6.0\transforms\e450bb42cf5853768592c6ec8e9986b4\transformed\navigation-compose-release\res
+com.markbencze.apktoolkit.app-tracing-1.2.0-36 C:\Users\harve\.gradle\caches\9.6.0\transforms\e68b8ca3ec83123d9c6735e490c5531b\transformed\tracing-1.2.0\res
+com.markbencze.apktoolkit.app-graphics-path-1.0.1-37 C:\Users\harve\.gradle\caches\9.6.0\transforms\e9bbedfd1daf633c9db47f694798a227\transformed\graphics-path-1.0.1\res
+com.markbencze.apktoolkit.app-navigation-runtime-release-38 C:\Users\harve\.gradle\caches\9.6.0\transforms\ea36020a3c734a3ccbfa469730e01e75\transformed\navigation-runtime-release\res
+com.markbencze.apktoolkit.app-ui-util-release-39 C:\Users\harve\.gradle\caches\9.6.0\transforms\fbf6e3508f3a18a2c25f933df63036fa\transformed\ui-util-release\res
+com.markbencze.apktoolkit.app-runtime-release-40 C:\Users\harve\.gradle\caches\9.6.0\transforms\fd6622809c533254670efcc8364c1dd3\transformed\runtime-release\res
+com.markbencze.apktoolkit.app-pngs-41 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\build\generated\res\pngs\release
+com.markbencze.apktoolkit.app-resValues-42 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\build\generated\res\resValues\release
+com.markbencze.apktoolkit.app-packageReleaseResources-43 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.markbencze.apktoolkit.app-packageReleaseResources-44 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.markbencze.apktoolkit.app-release-45 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.markbencze.apktoolkit.app-main-46 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\src\main\res
+com.markbencze.apktoolkit.app-release-47 C:\Users\harve\OneDrive\Desktop\Android studio projects\APKToolkit\app\src\release\res

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.markbencze.apktoolkit.app-mergeDebugResources-45:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\harve\\.gradle\\caches\\9.6.0\\transforms\\60c4edb7ca22cfd3d220cab16aba84e8\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

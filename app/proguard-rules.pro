@@ -1,0 +1,5 @@
+-keep class brut.** { *; }
+-keep class org.jf.** { *; }
+-keep class com.android.apksig.** { *; }
+-dontwarn brut.**
+-dontwarn org.jf.**

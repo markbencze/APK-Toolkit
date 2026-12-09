@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Scaled & Centered Group for Generous Adaptive Icon Padding -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.52"
+        android:scaleY="0.52">
+
+        <!-- Android Antenna Horns on Top of Flask -->
+        <path
+            android:pathData="M44,22 L38,15 M64,22 L70,15"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round" />
+
+        <!-- Outer Science Erlenmeyer Lab Beaker -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M48,22 h12 v12 l18,34 c2.5,4.7 0.2,10.6 -4.5,12.5 c-1.2,0.5 -2.5,0.8 -3.8,0.8 h-35.4 c-5.3,0 -9.6,-4.3 -9.6,-9.6 c0,-1.3 0.3,-2.6 0.8,-3.8 l18,-34 v-12 z" />
+
+        <!-- Inner Flask Fluid (Soft Blue Liquid) -->
+        <path
+            android:fillColor="#E3F1FF"
+            android:pathData="M40,50 l12.8,24.2 c0.8,1.5 2.4,2.5 4.1,2.5 h17.3 c2.6,0 4.7,-2.1 4.7,-4.7 c0,-0.6 -0.1,-1.2 -0.4,-1.8 l-8.5,-16.2 h-30 z" />
+
+        <!-- Liquid Surface Wave -->
+        <path
+            android:pathData="M38.5,52 c5,-3 10,3 15,0 c5,-3 10,3 15,0 c3,-1.8 6,-0.5 8,1"
+            android:strokeColor="#0381FE"
+            android:strokeWidth="2.8"
+            android:strokeLineCap="round" />
+
+        <!-- Flask Graduation / Measurement Ticks -->
+        <path
+            android:pathData="M52,56 h6 M50,62 h8 M46,68 h10"
+            android:strokeColor="#0381FE"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round" />
+
+        <!-- Coding Symbol < /> inside the Flask -->
+        <path
+            android:pathData="M44,60 l-5,5 l5,5 M64,60 l5,5 l-5,5 M57,58 l-6,14"
+            android:strokeColor="#0381FE"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Floating Science Reaction Bubbles -->
+        <path
+            android:fillColor="#0381FE"
+            android:pathData="M54,16 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+        <path
+            android:fillColor="#3E91FF"
+            android:pathData="M60,11 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+
+        <!-- Green Verified Badge Dot (Top Right) -->
+        <path
+            android:fillColor="#1A9E54"
+            android:pathData="M78,32 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+        <path
+            android:pathData="M74,32 l3,3 l5,-5"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
