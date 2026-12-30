@@ -2,6 +2,12 @@
 You may be able to just import this, sync and build as I've already added the aapt2 binary to this before uploading it but it's possible that you'll need to do a few things.  Not sure about that but feel free to give it a whirl and change whatever you want.  Hopefully you find it helpful!  Cheers!
 An offline, rootless Android Studio Kotlin project featuring a **pure Samsung One UI-inspired Jetpack Compose interface** (no Material You dynamic color overrides) and **device-independent framework management**.
 
+**Also by the same developer — Vectorfy, the PNG-to-SVG tracer:**
+
+[![Made with Vectorfy](https://raw.githubusercontent.com/markbencze/Statusfaction-Community-Creations/main/community/vectorfy/vectorfy-sample-packs-banner.png)](https://vectorfy.ca)
+
+*Click the image above to find out more.*
+
 ## Included Modules & Engines
 1. **Apktool 3.0.3 (`org.apktool:apktool-lib:3.0.3`)**: Full APK resource/Smali decoding, recompilation, and tagged framework installation (`-t <tag>`).
 2. **Device-Independent Framework Manager (`FrameworkManager.kt`)**:
